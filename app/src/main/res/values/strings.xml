@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">OpenScan QR</string>
+    <string name="hint">Pointe la caméra vers un QR code</string>
+    <string name="copy">Copier</string>
+    <string name="open">Ouvrir</string>
+    <string name="torch">Lampe</string>
+    <string name="copied">Copié</string>
+    <string name="no_perm">Permission caméra refusée</string>
+</resources>
