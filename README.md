@@ -1,4 +1,4 @@
-# OpenScan QR
+# OpenScan 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-00E5FF.svg)](LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/y2ki7/openscan-qr?include_prereleases&color=00E5FF)](https://github.com/y2ki7/openscan-qr/releases)
