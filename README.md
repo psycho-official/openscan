@@ -37,7 +37,7 @@ OpenScan QR is designed from the ground up to respect user privacy:
 
 ### Option 2: Automatic Updates via Obtainium
 1. Install [Obtainium](https://github.com/ImranR98/Obtainium).
-2. Add this repository URL: `https://github.com/y2ki7/openscan-qr`
+2. Add this repository URL: `https://github.com/y2ki7/openscan`
 3. Receive automatic update notifications whenever a new release is published.
 
 ---
