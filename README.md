@@ -53,3 +53,16 @@ OpenScan QR is designed from the ground up to respect user privacy:
 git clone [https://github.com/y2ki7/openscan-qr.git](https://github.com/y2ki7/openscan-qr.git)
 cd openscan-qr
 ./gradlew assembleRelease
+```
+
+The compiled APK will be generated at `app/build/outputs/apk/release/app-release.apk`.
+
+---
+
+## Contributing
+
+Contributions, bug reports, and feature suggestions are welcome! Feel free to open an [Issue](https://github.com/y2ki7/openscan-qr/issues) or submit a Pull Request.
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
