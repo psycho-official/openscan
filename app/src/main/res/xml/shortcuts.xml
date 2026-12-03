@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="scan"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_scan"
+        android:shortcutShortLabel="@string/shortcut_scan"
+        android:shortcutLongLabel="@string/shortcut_scan">
+        <intent
+            android:action="org.openscan.qr.action.SCAN"
+            android:targetPackage="org.openscan.qr"
+            android:targetClass="org.openscan.qr.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="gallery"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_gallery"
+        android:shortcutShortLabel="@string/gallery"
+        android:shortcutLongLabel="@string/gallery">
+        <intent
+            android:action="org.openscan.qr.action.GALLERY"
+            android:targetPackage="org.openscan.qr"
+            android:targetClass="org.openscan.qr.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="create"
+        android:enabled="true"
+        android:icon="@drawable/ic_sc_create"
+        android:shortcutShortLabel="@string/create"
+        android:shortcutLongLabel="@string/create">
+        <intent
+            android:action="org.openscan.qr.action.CREATE"
+            android:targetPackage="org.openscan.qr"
+            android:targetClass="org.openscan.qr.CreateActivity" />
+    </shortcut>
+</shortcuts>
