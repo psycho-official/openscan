@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">OpenScan</h1>
 
 <p align="center">
@@ -7,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/psycho-official/openscan/releases"><img src="https://img.shields.io/github/v/release/psycho-official/openscan?include_prereleases&color=blue&label=release" alt="Release"></a>
-  <a href="https://github.com/psycho-official/openscan/actions/workflows/release.yml"><img src="https://github.com/psycho-official/openscan/actions/workflows/release.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Kotlin-100%25-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/network%20permission-none-brightgreen" alt="Network permission: none">
@@ -15,8 +14,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/screen-1.png" alt="Scanner" width="260">
-  <img src="assets/screen-2.png" alt="Result sheet" width="260">
+  <img src="assets/screen-1.jpg" alt="Scanner" width="260">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/screen-2.jpg" alt="Result sheet" width="260">
 </p>
 
 ## Features
@@ -65,4 +65,3 @@ The APK is generated at `app/build/outputs/apk/debug/`.
 ## License
 
 Released under the [MIT License](LICENSE).
-```
