@@ -1,67 +1,68 @@
-<div align="center">
-
-# OpenScan
-
-**A private, offline QR code and barcode scanner for Android.**  
-No network permission. No trackers. No ads. Open source.
-
-[![Release](https://img.shields.io/github/v/release/psycho-official/openscan?color=blue&label=release)](https://github.com/psycho-official/openscan/releases)
-[![CI](https://github.com/psycho-official/openscan/actions/workflows/release.yml/badge.svg)](https://github.com/psycho-official/openscan/actions/workflows/release.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white)
-![Network Permission](https://img.shields.io/badge/network%20permission-none-00B4D8)
-[![Stars](https://img.shields.io/github/stars/psycho-official/openscan?style=flat)](https://github.com/psycho-official/openscan/stargazers)
-
-</div>
-
----
-
-## Screenshots
+```markdown
+<h1 align="center">OpenScan</h1>
 
 <p align="center">
-  <img src="asset/screen%201.png" alt="Scanner" width="260" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="asset/screen%202.png" alt="Result sheet" width="260" />
+  Private, offline QR &amp; barcode scanner for Android.
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/psycho-official/openscan/releases"><img src="https://img.shields.io/github/v/release/psycho-official/openscan?include_prereleases&color=blue&label=release" alt="Release"></a>
+  <a href="https://github.com/psycho-official/openscan/actions/workflows/release.yml"><img src="https://github.com/psycho-official/openscan/actions/workflows/release.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/network%20permission-none-brightgreen" alt="Network permission: none">
+  <a href="https://github.com/psycho-official/openscan/stargazers"><img src="https://img.shields.io/github/stars/psycho-official/openscan?style=flat&color=yellow" alt="GitHub stars"></a>
+</p>
+
+<p align="center">
+  <img src="assets/screen-1.png" alt="Scanner" width="260">
+  <img src="assets/screen-2.png" alt="Result sheet" width="260">
+</p>
 
 ## Features
 
-- **Scan:** QR codes plus EAN-13, EAN-8, UPC-A, UPC-E, Code 128, and Code 39, directly from the camera or from a gallery image.
-- **Smart actions:** Instant actions for links, Wi-Fi networks, contacts (vCard), calendar events, `geo:`, `mailto:`, `tel:`, `smsto:`, and `otpauth://`.
-- **2FA codes:** Secrets are masked by default with a reveal toggle and a quick shortcut to your 2FA app. Secrets are never saved to history.
-- **Link safety (computed locally):** Tracking parameters (`utm_*`, `fbclid`, `gclid`, `si`, `ref`, `igshid`) are stripped automatically with a choice between *Open clean link* and *Open original*, plus warnings for unencrypted `http://`, URL shorteners, and Punycode look-alike domains.
-- **Local history:** Stored exclusively on your device with search, copy, open, share, delete, and clear all. **Incognito mode** pauses history saving instantly.
-- **Create QR codes:** Generate QR codes offline from text, a URL, the clipboard, or Wi-Fi credentials, then save as PNG or share.
-- **Batch scan:** Continuous scanning that vibrates and saves without opening the result sheet, complete with **pinch-to-zoom** and torch control.
-- **Android integration:** Quick Settings tile and launcher shortcuts (*Scan*, *Gallery*, *Create*).
-- **Themes:** Dark, AMOLED black, and Material You dynamic colors.
-- **11 languages:** Built-in in-app picker supporting English, Français, Español, Deutsch, Italiano, Português, Русский, العربية, 中文, 日本語, and हिन्दी.
+- **QR codes & barcodes**: scans all common 1D/2D formats via ZXing.
+- **Smart actions**: open links, add contacts, join Wi-Fi, compose emails/SMS, add calendar events, view locations.
+- **Masked 2FA**: one-time-password secrets are hidden by default and revealed on demand.
+- **Local URL tracker stripper**: removes tracking parameters (`utm_*`, `fbclid`, `gclid`, …) on-device before opening links.
+- **Local history + incognito mode**: scan history stays on your device; incognito disables saving entirely.
+- **Offline QR generator**: create QR codes for text, links, Wi-Fi and more without any network.
+- **Batch scan**: scan multiple codes in a row and review them together.
+- **Quick Settings tiles & shortcuts**: launch the scanner in one tap.
+- **Themes**: light, dark, and system-adaptive.
+- **11 languages**.
 
----
+## Privacy
 
-## Privacy & Permissions
+OpenScan declares **no `INTERNET` permission**. It cannot send data anywhere.
 
-- **Zero network access:** `INTERNET` is completely absent from the app manifest. Data can physically never leave your device.
-- **Minimal permissions:** Only `CAMERA` is requested (and remains optional if you only scan images from your gallery).
-- **100% on-device processing:** Barcode decoding, tracking parameter removal, and QR generation run entirely locally.
-
----
+- Everything (scanning, tracker stripping, history, QR generation) runs on-device.
+- No analytics, no ads, no telemetry, no accounts.
+- History is stored locally and can be cleared at any time.
 
 ## Installation
 
-1. Go to the [**Releases**](https://github.com/psycho-official/openscan/releases) page and download the latest `.apk` file.
-2. Open the downloaded file on your Android device (Android 7.0 or higher) and allow installation from unknown sources if prompted.
-3. Install and launch **OpenScan**.
+1. Download the latest APK from the [Releases](https://github.com/psycho-official/openscan/releases) page.
+2. Allow installation from unknown sources if prompted.
+3. Open the APK and install.
 
----
+Requires Android 7.0 (API 24) or higher.
 
-## Tech Stack & Building
+## Build
 
-Built with **Kotlin**, **Jetpack Compose**, and **ZXing**.
+Requirements: JDK 17+, Android SDK.
 
 ```bash
-git clone [https://github.com/psycho-official/openscan.git](https://github.com/psycho-official/openscan.git)
+git clone https://github.com/psycho-official/openscan.git
 cd openscan
 ./gradlew assembleDebug
+```
+
+The APK is generated at `app/build/outputs/apk/debug/`.
+
+**Stack:** Kotlin · Jetpack Compose · ZXing
+
+## License
+
+Released under the [MIT License](LICENSE).
+```
