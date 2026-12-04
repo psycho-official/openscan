@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/screen-1.jpg" alt="Scanner" width="260">
+  <img src="assets/screen1.jpg" alt="Scanner" width="260">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/screen-2.jpg" alt="Result sheet" width="260">
+  <img src="assets/screen2.jpg" alt="Result sheet" width="260">
 </p>
 
 ## Features
